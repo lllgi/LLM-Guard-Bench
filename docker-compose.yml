@@ -5,8 +5,8 @@ services:
     ports:
       - "8000:8000"
     volumes:
-      - ./data:/app/data
-      - ./output:/app/output
+      - llm-guard-bench-data:/app/data
+      - llm-guard-bench-output:/app/output
     environment:
       - OPENAI_API_KEY=${OPENAI_API_KEY:-}
     extra_hosts:
@@ -28,3 +28,7 @@ services:
     depends_on:
       - llm-guard-bench-api
     restart: unless-stopped
+
+volumes:
+  llm-guard-bench-data:
+  llm-guard-bench-output:
