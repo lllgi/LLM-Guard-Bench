@@ -1,0 +1,32 @@
+services:
+  llm-guard-bench-api:
+    build: .
+    container_name: llm-guard-bench-api
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data
+      - ./output:/app/output
+    env_file:
+      - .env
+    environment:
+      - OPENAI_API_KEY=${OPENAI_API_KEY:-}
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+
+  llm-guard-bench-frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: llm-guard-bench-frontend
+    ports:
+      - "3000:80"
+    depends_on:
+      - llm-guard-bench-api
+    restart: unless-stopped
