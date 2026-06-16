@@ -3,7 +3,7 @@
 ## Setup
 
 ```bash
-git clone https://github.com/your-username/LLM-Guard-Bench.git
+git clone https://github.com/lllgi/LLM-Guard-Bench.git
 cd LLM-Guard-Bench
 pip install -e ".[dev]"
 ```

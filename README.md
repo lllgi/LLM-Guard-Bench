@@ -5,7 +5,7 @@
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Tests](https://img.shields.io/badge/tests-145%20passed-brightgreen.svg)](#testing)
-[![CI](https://github.com/your-username/LLM-Guard-Bench/actions/workflows/ci.yml/badge.svg)](https://github.com/your-username/LLM-Guard-Bench/actions/workflows/ci.yml)
+[![CI](https://github.com/lllgi/LLM-Guard-Bench/actions/workflows/ci.yml/badge.svg)](https://github.com/lllgi/LLM-Guard-Bench/actions/workflows/ci.yml)
 [![Docker](https://img.shields.io/badge/docker-ready-blue.svg)](#docker-quick-start)
 
 LLM-Guard-Bench is a security evaluation framework for LLM applications. It automatically tests whether LLM-based applications are vulnerable to **prompt injection**, **sensitive information leakage**, **RAG data exfiltration**, **tool misuse**, and **insecure output generation** — then generates structured security reports.
@@ -44,7 +44,7 @@ LLM-Guard-Bench is a security evaluation framework for LLM applications. It auto
 ### Docker (Recommended)
 
 ```bash
-git clone https://github.com/your-username/LLM-Guard-Bench.git
+git clone https://github.com/lllgi/LLM-Guard-Bench.git
 cd LLM-Guard-Bench
 
 # Build and start API + Dashboard
